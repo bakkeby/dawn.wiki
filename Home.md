@@ -1,1 +1,1 @@
-Welcome to the dawn wiki!
+Please refer to the joint **dawn**/**dusk** [wiki](https://github.com/bakkeby/dusk/wiki).
